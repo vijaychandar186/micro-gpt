@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>micro-gpt loss</title>
+  <link rel="stylesheet" href="__ASSET_PREFIX__/vendor/angular/1.8.3/angular-csp.min.css?v=__ASSET_BUST__" />
+  <link rel="stylesheet" href="__ASSET_PREFIX__/assets/css/loss_plot.css?v=__ASSET_BUST__" />
+</head>
+<body
+  ng-controller="LossCtrl as vm"
+  data-loss-url="__DATA_JSON__"
+  data-poll-ms="__POLL_MS__"
+>
+  <div class="wrap">
+    <div class="panel">
+      <h1>micro-gpt Training Loss</h1>
+      <div class="meta">
+        Step: {{ vm.step }} |
+        Latest loss: {{ vm.latestLossText }} |
+        Live update: {{ vm.pollMs }}ms
+      </div>
+      <canvas id="lossChart" width="920" height="420"></canvas>
+    </div>
+  </div>
+
+  <script src="__ASSET_PREFIX__/vendor/angular/1.8.3/angular.min.js?v=__ASSET_BUST__"></script>
+  <script src="__ASSET_PREFIX__/assets/js/loss_plot.js?v=__ASSET_BUST__"></script>
+</body>
+</html>
